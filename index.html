@@ -164,6 +164,19 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:700px){.sm-venue{grid-template-columns:1fr}}
 .sm-venue img{width:100%;border-radius:10px;border:1px solid var(--rule);display:block;box-shadow:0 6px 20px rgba(43,37,34,.08)}
 
+/* 1kisei campaign */
+.cp{background:#fff}
+.cp-badge{display:inline-block;margin-top:1rem;background:var(--ink);color:#fff;font-size:13px;font-weight:500;padding:.35rem 1.1rem;border-radius:999px}
+.cp-gel{margin-top:2rem;background:var(--blush);border-radius:14px;padding:1.6rem 2rem}
+.cp-gel h3{font-size:17px;font-weight:500;margin-bottom:.4rem}
+.cp-gel p{font-size:14px}
+.cp-tag{display:inline-block;background:var(--peach-d);color:#fff;font-size:12px;font-weight:500;padding:.1rem .7rem;border-radius:4px;margin-right:.5rem}
+.cp .card{text-align:center}
+.cp .card .big{font-family:var(--serif);font-size:2.6rem;line-height:1.1;color:var(--peach-d);margin:.3rem 0}
+.cp-flex{display:grid;grid-template-columns:1fr 240px;gap:2.5rem;align-items:start;margin-top:2rem}
+@media(max-width:760px){.cp-flex{grid-template-columns:1fr}}
+.cp-flex img{width:100%;border-radius:10px;border:1px solid var(--rule);display:block;box-shadow:0 6px 20px rgba(43,37,34,.08)}
+
 footer{background:var(--ink);color:#c9bcb4;padding:3rem 0;font-size:12.5px}
 footer .logo{color:#fff}
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;align-items:end}
@@ -217,6 +230,7 @@ footer .logo{color:#fff}
         <li><a href="#about">スクールについて</a></li>
         <li><a href="#course">コース</a></li>
         <li><a href="#setsumeikai">説明会・見学会</a></li>
+        <li><a href="#campaign">1期生募集</a></li>
         <li><a href="#kanazawa">金沢校</a></li>
         <li><a href="#recruit">生徒・講師募集</a></li>
         <li><a href="#teacher">講師紹介</a></li>
@@ -238,7 +252,8 @@ footer .logo{color:#fff}
       <a href="#recruit" class="btn" onclick="openTab('student')">見学・無料体験を申し込む</a>
       <a href="#kanazawa" class="btn ghost">金沢校のご案内</a>
     </div>
-    <a href="#setsumeikai" class="news"><b>NEWS</b>金沢校 スクール説明会・見学会 12/10〜12/12 開催（予約制・参加無料）</a>
+    <a href="#setsumeikai" class="news"><b>NEWS</b>金沢校 スクール説明会・見学会 12/10〜12/12 開催（予約制・参加無料）</a><br>
+    <a href="#campaign" class="news" style="margin-top:.6rem"><b>CAMPAIGN</b>金沢校 1期生募集（先着8名様・12月末まで）</a>
   </div>
 </div>
 
@@ -339,6 +354,38 @@ footer .logo{color:#fff}
         </div>
       </div>
       <figure class="ph-fig"><a href="images/setsumeikai-flyer.pdf" target="_blank" rel="noopener"><img src="images/setsumeikai-flyer.jpg" alt="金沢校 スクール説明会・見学会のチラシ" style="max-height:none"></a><figcaption>タップでチラシ（PDF）を表示</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGN 1KISEI -->
+<section id="campaign" class="cp">
+  <div class="wrap">
+    <span class="eyebrow">Campaign — Kanazawa</span>
+    <h2 class="sec">金沢校 1期生募集</h2>
+    <p class="sec-lead">金沢校の1期生として入学される方に，特典をご用意しました．</p>
+    <span class="cp-badge">2026年12月末までのお申込み・ご入金で</span>
+    <div class="cp-flex">
+      <div>
+        <div class="cp-gel">
+          <h3>金沢校でジェルマスターコースをお申込みの方へ</h3>
+          <p><span class="cp-tag">先着3名様</span><b style="font-weight:500">豊橋本校でのブートキャンプが無料</b>（ジェル集中レッスン・7月頃予定）</p>
+          <p style="color:var(--stone);font-size:13px;margin-top:.3rem">受講料・宿泊費用は本校が負担します．※本校までの交通費はご負担ください．</p>
+        </div>
+        <p style="margin-top:2rem;font-size:14px"><span class="cp-tag">先着8名様限定</span>少人数制のため，定員になり次第終了</p>
+        <div class="grid3" style="margin-top:1rem">
+          <div class="card"><h3>分割手数料</h3><div class="big">0円</div><p>3・6・12回払い</p></div>
+          <div class="card"><h3>ディプロマ講座</h3><div class="big">50%OFF</div><p>3社から選べます</p></div>
+          <div class="card"><h3>プロ愛用の<br>ネイルバッグ</h3><div class="big" style="font-size:1.8rem">プレゼント</div></div>
+        </div>
+        <p class="sm-note" style="text-align:center">対象メーカー：スパルーチェ／ココイスト／リュージェル</p>
+        <p style="margin-top:1.2rem;font-size:14px"><b style="font-weight:500;color:var(--peach-d)">さらに</b>　溶剤・トレー類のレンタルが卒業まで無料（通常2万円）</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem">
+          <a href="#recruit" class="btn" onclick="joinSetsumei('');return false;">説明会・見学会を予約する</a>
+          <a href="tel:09035666954" class="btn ghost">電話で問い合わせる（090-3566-6954）</a>
+        </div>
+      </div>
+      <figure class="ph-fig"><a href="images/kanazawa-1kisei-campaign.pdf" target="_blank" rel="noopener"><img src="images/kanazawa-1kisei-campaign.jpg" alt="金沢校 1期生募集キャンペーンの案内はがき" style="max-height:none"></a><figcaption>タップで案内はがき（PDF）を表示</figcaption></figure>
     </div>
   </div>
 </section>
