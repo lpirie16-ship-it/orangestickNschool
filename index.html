@@ -149,7 +149,8 @@ textarea{min-height:110px;resize:vertical}
 .sm-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
 .sm-badges span{background:#fff;border:1px solid var(--peach);color:var(--peach-d);border-radius:999px;padding:.3rem 1rem;font-size:13px;font-weight:500}
 .days{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
-@media(max-width:700px){.days{grid-template-columns:1fr}}
+.days2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.days,.days2{grid-template-columns:1fr}}
 .day{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:1.4rem}
 .day h3{font-family:var(--serif);font-size:2rem;font-weight:400;line-height:1;margin-bottom:1rem}
 .day h3 small{font-family:var(--sans);font-size:13px;color:var(--peach-d);margin-left:.3rem}
@@ -231,6 +232,7 @@ footer .logo{color:#fff}
         <li><a href="#course">コース</a></li>
         <li><a href="#setsumeikai">説明会・見学会</a></li>
         <li><a href="#campaign">1期生募集</a></li>
+        <li><a href="#special">特別レッスン</a></li>
         <li><a href="#kanazawa">金沢校</a></li>
         <li><a href="#recruit">生徒・講師募集</a></li>
         <li><a href="#teacher">講師紹介</a></li>
@@ -253,7 +255,8 @@ footer .logo{color:#fff}
       <a href="#kanazawa" class="btn ghost">金沢校のご案内</a>
     </div>
     <a href="#setsumeikai" class="news"><b>NEWS</b>金沢校 スクール説明会・見学会 12/10〜12/12 開催（予約制・参加無料）</a><br>
-    <a href="#campaign" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 1期生募集（先着8名様・12月末まで）</a>
+    <a href="#campaign" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 1期生募集（先着8名様・12月末まで）</a><br>
+    <a href="#special" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 特別レッスンDay 12/22・12/23（2時間7,000円・各回定員8名）</a>
   </div>
 </div>
 
@@ -390,6 +393,38 @@ footer .logo{color:#fff}
   </div>
 </section>
 
+<!-- SPECIAL LESSON DAY -->
+<section id="special" class="sm">
+  <div class="wrap">
+    <span class="eyebrow">Special Lesson Day — Kanazawa</span>
+    <h2 class="sec">特別レッスンDay</h2>
+    <p class="sec-lead">通常3時間16,500円のレッスンを，<b style="font-weight:500;color:var(--peach-d)">2時間 7,000円</b>で受講いただけます．<br>JNA常任本部認定講師から直接学べるチャンスです．</p>
+    <div class="sm-badges"><span>2026年12月22日・23日</span><span>2時間 7,000円</span><span>各回 定員8名</span><span>初めての方も大歓迎</span></div>
+
+    <div class="days days2">
+      <div class="day"><h3>12/22<small>（火）</small></h3><div class="slots">
+        <button class="slot" onclick="joinLesson('12/22（火）13:00〜')">13:00〜</button></div></div>
+      <div class="day"><h3>12/23<small>（水）</small></h3><div class="slots">
+        <button class="slot" onclick="joinLesson('12/23（水）10:30〜')">10:30〜</button>
+        <button class="slot" onclick="joinLesson('12/23（水）13:00〜')">13:00〜</button></div></div>
+    </div>
+    <p class="sm-note">※各回定員8名．定員になり次第，受付を締め切ります．お早めにお申し込みください．時間をタップすると予約フォームに入力されます．</p>
+
+    <div class="card" style="margin-top:2rem"><h3 style="margin-top:0">こんな方におすすめです</h3><ul>
+      <li>1月のJNECネイリスト技能検定 3級・2級を受験される方</li>
+      <li>セルフで受験される方，再受験で不安がある方</li>
+      <li>ネイルに興味があり，はじめて体験してみたい方</li>
+      <li>ネイルの練習をこれから始めたい方</li>
+      <li>「ネイルのレッスンってどんな感じ？」と気になっている方</li></ul></div>
+
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem">
+      <a href="#recruit" class="btn" onclick="joinLesson('');return false;">特別レッスンを予約する</a>
+      <a href="tel:09035666954" class="btn ghost">電話で問い合わせる（090-3566-6954）</a>
+    </div>
+    <p class="sm-note">会場：ネイルスクール オレンジスティック 金沢校（石川県金沢市駅西本町1-3-20 近藤ビル202）／LINE公式 <a href="https://line.me/R/ti/p/@977cdpja" target="_blank" rel="noopener">@977cdpja</a> でも受け付けています．</p>
+  </div>
+</section>
+
 <!-- KANAZAWA -->
 <section id="kanazawa" class="kz">
   <div class="wrap">
@@ -415,6 +450,7 @@ footer .logo{color:#fff}
         <li><b>地元・金沢で本格的に学べる</b>遠方のスクールに通わなくても、資格取得からサロンワークまで金沢で学べます。</li>
         <li><b>本校とつながるサポート</b>豊橋本校の講師陣と連携し、検定対策や開業ノウハウも本校と同じ内容でサポートします。</li>
         <li><b>スクール説明会・見学会 12/10〜12/12</b>個別・少人数制、参加無料。まずは雰囲気を見にきてください。<a href="#setsumeikai" style="color:#f0a97f">日程を見る →</a></li>
+        <li><b>特別レッスンDay 12/22・12/23</b>2時間7,000円（通常3時間16,500円）、各回定員8名。<a href="#special" style="color:#f0a97f">詳しく見る →</a></li>
       </ul>
     </div>
   </div>
@@ -452,7 +488,7 @@ footer .logo{color:#fff}
           <div><label>メールアドレス</label><input name="メール" type="email"></div>
         </div>
         <div class="frow">
-          <div><label>ご希望内容</label><select name="ご希望内容"><option>説明会・見学会（金沢校 12/10〜12）</option><option>見学</option><option>無料体験</option><option>資料請求・相談</option></select></div>
+          <div><label>ご希望内容</label><select name="ご希望内容"><option>説明会・見学会（金沢校 12/10〜12）</option><option>特別レッスンDay（金沢校 12/22・23）</option><option>見学</option><option>無料体験</option><option>資料請求・相談</option></select></div>
           <div><label>ご希望日時（第1・第2希望）</label><input name="希望日時" placeholder="例）12/5 午前、12/8 14時〜"></div>
         </div>
         <div><label>ネイル経験・ご質問など</label><textarea name="備考"></textarea></div>
@@ -599,6 +635,14 @@ function joinSetsumei(slot){
   const f=document.getElementById('f-student');
   f.elements['希望校舎'].value='金沢校';
   f.elements['ご希望内容'].value='説明会・見学会（金沢校 12/10〜12）';
+  if(slot) f.elements['希望日時'].value=slot;
+  document.getElementById('recruit').scrollIntoView({behavior:'smooth'});
+}
+function joinLesson(slot){
+  openTab('student');
+  const f=document.getElementById('f-student');
+  f.elements['希望校舎'].value='金沢校';
+  f.elements['ご希望内容'].value='特別レッスンDay（金沢校 12/22・23）';
   if(slot) f.elements['希望日時'].value=slot;
   document.getElementById('recruit').scrollIntoView({behavior:'smooth'});
 }
