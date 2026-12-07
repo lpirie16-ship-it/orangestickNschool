@@ -59,6 +59,11 @@ nav a:hover{color:var(--peach)}
 .photo-strip img,.ph-fig img{width:100%;height:100%;max-height:360px;object-fit:cover;border-radius:14px;display:block}
 figcaption{font-size:12px;color:var(--stone);margin-top:.5rem}
 @media(max-width:700px){.photo-strip{grid-template-columns:1fr}}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:2rem}
+.gallery-grid figure{margin:0}
+.gallery-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.gallery-cap{font-size:12px;color:var(--stone);margin-top:.6rem}
+@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
 .about-head{display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .about-head img{width:120px;height:120px}
 .course-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
@@ -561,6 +566,13 @@ footer .logo{color:#fff}
     <span class="eyebrow">Instagram</span>
     <h2 class="sec">作品・授業の様子</h2>
     <p class="sec-lead">講師の作品や授業の様子をInstagramで発信しています。</p>
+    <div class="gallery-grid">
+      <figure><img src="images/lesson-20261205-1.jpg" alt="モデルの手で甘皮ケアを練習する生徒" loading="lazy"></figure>
+      <figure><img src="images/lesson-20261205-2.jpg" alt="講師が生徒の手元に寄り添って指導する様子" loading="lazy"></figure>
+      <figure><img src="images/lesson-20261205-3.jpg" alt="ネイルテーブルで実技練習をする生徒" loading="lazy"></figure>
+      <figure><img src="images/lesson-20261205-4.jpg" alt="ペアでモデルの爪に施術を練習する生徒" loading="lazy"></figure>
+    </div>
+    <p class="gallery-cap">授業の様子（2026年12月）。少人数で、講師がそばについて実技を指導します。</p>
     <div style="margin-top:2rem"><behold-widget feed-id="ViMTloHJNmNZcqWR6kQf"></behold-widget>
 <script>
   (() => {
