@@ -183,6 +183,17 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:760px){.cp-flex{grid-template-columns:1fr}}
 .cp-flex img{width:100%;border-radius:10px;border:1px solid var(--rule);display:block;box-shadow:0 6px 20px rgba(43,37,34,.08)}
 
+/* photo contest */
+.pc{background:var(--cream)}
+.pc-tag{display:inline-block;margin-top:1rem;background:#fff;border:1px solid #b08a3e;color:#8a6a2a;font-size:13px;font-weight:500;padding:.3rem 1rem;border-radius:999px}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
+@media(max-width:860px){.pc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pc-grid{grid-template-columns:1fr}}
+.pc-item{margin:0;background:#fff;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.pc-item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.pc-item figcaption{margin:0;padding:.9rem 1.1rem;font-size:13px;color:var(--ink)}
+.pc-item figcaption b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#8a6a2a;font-weight:400;margin-right:.6rem}
+.pc-soon{border:1px dashed #cdb88a;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;min-height:200px;padding:1.5rem;font-size:13px;color:var(--stone)}
 footer{background:var(--ink);color:#c9bcb4;padding:3rem 0;font-size:12.5px}
 footer .logo{color:#fff}
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;align-items:end}
@@ -240,6 +251,7 @@ footer .logo{color:#fff}
         <li><a href="#spring">春の入学</a></li>
         <li><a href="#special">特別レッスン</a></li>
         <li><a href="#kanazawa">金沢校</a></li>
+        <li><a href="#photocontest">フォトコンテスト</a></li>
         <li><a href="#recruit">生徒・講師募集</a></li>
         <li><a href="#teacher">講師紹介</a></li>
         <li><a href="#instagram">Instagram</a></li>
@@ -498,6 +510,23 @@ footer .logo{color:#fff}
         <li><b>スクール説明会・見学会 12/10〜12/12</b>個別・少人数制、参加無料。まずは雰囲気を見にきてください。<a href="#setsumeikai" style="color:#f0a97f">日程を見る →</a></li>
         <li><b>特別レッスンDay 12/22・12/23</b>2時間7,000円（通常3時間16,500円）・いずれも税込、各回定員8名。<a href="#special" style="color:#f0a97f">詳しく見る →</a></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO CONTEST -->
+<section id="photocontest" class="pc">
+  <div class="wrap">
+    <span class="eyebrow">Photo Contest — Kanazawa Collection</span>
+    <h2 class="sec">金沢コレクション フォトコンテスト</h2>
+    <p class="sec-lead">金沢校の開校を記念して，卒業生が「金沢」をテーマにデザインした作品を紹介します．金箔や加賀五彩など，金沢らしさを指先で表現しました．</p>
+    <span class="pc-tag">金沢校オープン記念</span>
+    <div class="pc-grid">
+      <figure class="pc-item">
+        <img src="images/kanazawa-photocon-01.jpg" alt="黒・白・金のネイルチップ5本。パールと金のパーツ、金箔、赤・紫・白の花の手描きアート、金のうねりのあるデザイン" loading="lazy" width="1200" height="900">
+        <figcaption><b>No.01</b>黒地に金箔と花文様，パールで仕上げた和のデザイン</figcaption>
+      </figure>
+      <div class="pc-soon">作品は順次掲載します</div>
     </div>
   </div>
 </section>
