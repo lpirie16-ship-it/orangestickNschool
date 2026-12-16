@@ -162,6 +162,8 @@ textarea{min-height:110px;resize:vertical}
 .slots{display:flex;flex-wrap:wrap;gap:.5rem}
 .slot{font-family:var(--sans);font-size:14px;font-weight:500;background:var(--blush);border:1px solid transparent;border-radius:8px;padding:.5rem .9rem;min-height:44px;cursor:pointer;color:var(--ink)}
 .slot:hover{border-color:var(--peach);background:#fff}
+.slot.closed{text-decoration:line-through;color:#aaa;background:#f3f0ee;cursor:default}
+.slot.closed:hover{border-color:transparent;background:#f3f0ee}
 .sm-note{font-size:12.5px;color:var(--stone);margin-top:1rem}
 .sm .card ul{list-style:none;font-size:13.5px}
 .sm .card li{padding:.4rem 0;border-bottom:1px dashed var(--rule)}
@@ -275,7 +277,7 @@ footer .logo{color:#fff}
     <a href="#setsumeikai" class="news"><b>NEWS</b>豊橋本校・金沢校 スクール説明会・見学会のご案内（予約制・参加無料）</a><br>
     <a href="#campaign" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 1期生募集（先着8名様・12月末まで）</a><br>
     <a href="#spring" class="news" style="margin-top:.6rem"><b>NEWS</b>豊橋本校 春の入学キャンペーン（先着8名様・12/15〜3/20）</a><br>
-    <a href="#special" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 特別レッスンDay 12/22・12/23（2時間7,000円・税込／各回定員8名）</a>
+    <a href="#special" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 特別レッスンDay 12/22・12/23（2時間7,000円・税込／各回定員2名）</a>
   </div>
 </div>
 
@@ -465,16 +467,21 @@ footer .logo{color:#fff}
     <span class="eyebrow">Special Lesson Day — Kanazawa</span>
     <h2 class="sec">特別レッスンDay</h2>
     <p class="sec-lead">通常3時間16,500円（税込）のレッスンを，<b style="font-weight:500;color:var(--peach-d)">2時間 7,000円（税込）</b>で受講いただけます．<br>JNA常任本部認定講師から直接学べるチャンスです．</p>
-    <div class="sm-badges"><span>2026年12月22日・23日</span><span>2時間 7,000円（税込）</span><span>各回 定員8名</span><span>初めての方も大歓迎</span></div>
+    <div class="sm-badges"><span>2026年12月22日・23日</span><span>2時間 7,000円（税込）</span><span>各回 定員2名</span><span>初めての方も大歓迎</span></div>
 
     <div class="days days2">
       <div class="day"><h3>12/22<small>（火）</small></h3><div class="slots">
-        <button class="slot" onclick="joinLesson('12/22（火）13:00〜')">13:00〜</button></div></div>
+        <button class="slot" onclick="joinLesson('12/22（火）13:00〜')">13:00〜</button>
+        <button class="slot" onclick="joinLesson('12/22（火）14:00〜')">14:00〜</button>
+        <button class="slot" onclick="joinLesson('12/22（火）15:00〜')">15:00〜</button>
+        <button class="slot" onclick="joinLesson('12/22（火）18:00〜')">18:00〜</button></div></div>
       <div class="day"><h3>12/23<small>（水）</small></h3><div class="slots">
-        <button class="slot" onclick="joinLesson('12/23（水）10:30〜')">10:30〜</button>
-        <button class="slot" onclick="joinLesson('12/23（水）13:00〜')">13:00〜</button></div></div>
+        <button class="slot" onclick="joinLesson('12/23（水）9:00〜')">9:00〜</button>
+        <button class="slot closed" disabled aria-label="10:30〜 受付終了">10:30〜</button>
+        <button class="slot" onclick="joinLesson('12/23（水）13:00〜')">13:00〜</button>
+        <button class="slot" onclick="joinLesson('12/23（水）15:00〜')">15:00〜</button></div></div>
     </div>
-    <p class="sm-note">※各回定員8名．定員になり次第，受付を締め切ります．お早めにお申し込みください．時間をタップすると予約フォームに入力されます．</p>
+    <p class="sm-note">※各回定員2名．定員になり次第，受付を締め切ります．お早めにお申し込みください．時間をタップすると予約フォームに入力されます．</p>
 
     <div class="card" style="margin-top:2rem"><h3 style="margin-top:0">こんな方におすすめです</h3><ul>
       <li>1月のJNECネイリスト技能検定 3級・2級を受験される方</li>
@@ -516,7 +523,7 @@ footer .logo{color:#fff}
         <li><b>地元・金沢で本格的に学べる</b>遠方のスクールに通わなくても、資格取得からサロンワークまで金沢で学べます。</li>
         <li><b>本校とつながるサポート</b>豊橋本校の講師陣と連携し、検定対策や開業ノウハウも本校と同じ内容でサポートします。</li>
         <li><b>スクール説明会・見学会</b>個別・少人数制、参加無料。まずは雰囲気を見にきてください。<a href="#setsumeikai" style="color:#f0a97f">詳しく見る →</a></li>
-        <li><b>特別レッスンDay 12/22・12/23</b>2時間7,000円（通常3時間16,500円）・いずれも税込、各回定員8名。<a href="#special" style="color:#f0a97f">詳しく見る →</a></li>
+        <li><b>特別レッスンDay 12/22・12/23</b>2時間7,000円（通常3時間16,500円）・いずれも税込、各回定員2名。<a href="#special" style="color:#f0a97f">詳しく見る →</a></li>
       </ul>
     </div>
   </div>
