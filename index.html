@@ -111,6 +111,14 @@ figcaption{font-size:12px;color:var(--stone);margin-top:.5rem}
 .tab.on{color:var(--ink);border-bottom-color:var(--peach);font-weight:500}
 .panel{display:none;padding-top:2.5rem}
 .panel.on{display:block}
+.ks{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid var(--rule);border-radius:14px;overflow:hidden;margin-top:2rem}
+.ks th,.ks td{text-align:left;padding:.85rem 1.1rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.ks thead th{background:var(--cream);font-weight:500;font-size:12.5px;color:var(--stone)}
+.ks tr:last-child td{border-bottom:none}
+.ks tr.of td{background:#fbfaf6;color:var(--stone)}
+.ks .lv{display:inline-block;font-size:12px;font-weight:500;padding:.1rem .6rem;border-radius:999px;background:var(--blush);color:var(--peach-d);white-space:nowrap}
+.ks tr.of .lv{background:#efe9da;color:#8a6a2a}
+@media(max-width:640px){.ks thead{display:none}.ks tr{display:block;border-bottom:1px solid var(--rule);padding:.6rem 0}.ks td{display:block;border:none;padding:.2rem 1.1rem}.ks td:first-child{font-weight:500;color:var(--ink)}.ks td:last-child::before{content:"申込締切：";color:var(--stone);font-size:12.5px}}
 .req{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--rule)}
 .req th,.req td{text-align:left;padding:1rem 1.4rem;border-bottom:1px solid var(--rule);vertical-align:top}
 .req th{width:170px;background:var(--cream);font-weight:500;font-size:13px}
@@ -249,6 +257,7 @@ footer .logo{color:#fff}
         <li><a href="#photocontest">フォトコンテスト</a></li>
         <li><a href="#about">スクールについて</a></li>
         <li><a href="#course">コース</a></li>
+        <li><a href="#kentei">検定日程</a></li>
         <li><a href="#setsumeikai">説明会・見学会</a></li>
         <li><a href="#campaign">1期生募集</a></li>
         <li><a href="#spring">春の入学</a></li>
@@ -346,6 +355,30 @@ footer .logo{color:#fff}
         <ul><li>各メーカーのディプロマセミナー</li><li>1日完結のディプロマセミナーも開催しています</li><li>エデュケーターを目指すコースもあります</li><li>対応メーカー：スパルーチェ／ココイスト／リュージェル</li></ul><img class="course-img" src="images/teacher-demo.jpg" alt="講師が施術をデモンストレーションするセミナーの様子"></div>
     </div>
     <div class="benefit"><strong>豊橋本校 修了生の特典</strong>JNA本部認定校ディプロマの授与／JNAジェルネイル技能検定 初級試験の免除／資格試験の優遇／セミナー割引／JNA主催コンペティション出場料割引／入会金免除</div>
+  </div>
+</section>
+
+<!-- KENTEI -->
+<section id="kentei">
+  <div class="wrap">
+    <span class="eyebrow">Exam Schedule 2027</span>
+    <h2 class="sec">2027年 ジェルネイル技能検定スケジュール</h2>
+    <p class="sec-lead">オレンジスティックネイルスクール（豊橋本校）では、JNAジェルネイル技能検定を校内で受験できます。<br>通い慣れた教室で、落ち着いて試験に臨めます。</p>
+    <table class="ks">
+      <thead><tr><th>実施日</th><th>実施級</th><th>区分・会場</th><th>申込締切</th></tr></thead>
+      <tbody>
+        <tr><td>毎月開催</td><td><span class="lv">初級</span></td><td>校内実施（豊橋本校）</td><td>受験月の前月10日</td></tr>
+        <tr><td>3月21日（日）</td><td><span class="lv">中級・上級</span></td><td>校内実施（豊橋本校）</td><td>1月20日（水）</td></tr>
+        <tr><td>5月23日（日）</td><td><span class="lv">中級・上級</span></td><td>校内実施（豊橋本校）</td><td>3月20日（土）</td></tr>
+        <tr class="of"><td>6月5日（土）・6日（日）<br><small>※JNA未発表・例年の日程からの目安</small></td><td><span class="lv">初級／中級・上級</span></td><td>JNAオフィシャル試験（札幌・仙台・東京・名古屋・大阪・広島・福岡）</td><td>JNA発表待ち（例年3月末頃）</td></tr>
+        <tr><td>8月1日（日）</td><td><span class="lv">中級・上級</span></td><td>校内実施（豊橋本校）</td><td>6月20日（日）</td></tr>
+        <tr><td>9月20日（月・祝）</td><td><span class="lv">中級・上級</span></td><td>校内実施（豊橋本校）</td><td>7月20日（火）</td></tr>
+        <tr class="of"><td>12月4日（土）・5日（日）<br><small>※JNA未発表・例年の日程からの目安</small></td><td><span class="lv">初級／中級・上級</span></td><td>JNAオフィシャル試験（札幌・仙台・東京・名古屋・大阪・広島・福岡）</td><td>JNA発表待ち（例年9月末頃）</td></tr>
+        <tr><td>12月12日（日）</td><td><span class="lv">中級・上級</span></td><td>校内実施（豊橋本校）</td><td>10月20日（水）</td></tr>
+      </tbody>
+    </table>
+    <div class="benefit" style="margin-top:1.5rem"><strong>校内受験のメリット</strong>2027年12月のオフィシャル試験から、会場ではモデルハンド・充電式ライトのみの受験に変わります。校内受験ではモデル（人の手）での受験もOK、ライトもご自身でお使いの物をそのままお使いいただけます。</div>
+    <p class="sm-note" style="margin-top:1rem">※校内実施は豊橋本校の在校生・卒業生が対象です。オフィシャル試験の日程・申込はJNAの発表をご確認ください。</p>
   </div>
 </section>
 
