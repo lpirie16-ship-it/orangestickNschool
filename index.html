@@ -204,6 +204,30 @@ textarea{min-height:110px;resize:vertical}
 .pc-item figcaption{margin:0;padding:.9rem 1.1rem;font-size:13px;color:var(--ink)}
 .pc-item figcaption b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#8a6a2a;font-weight:400;margin-right:.6rem}
 .pc-soon{border:1px dashed #cdb88a;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;min-height:200px;padding:1.5rem;font-size:13px;color:var(--stone)}
+.pc-sub{display:block;font-family:var(--sans);font-size:clamp(1rem,2.2vw,1.25rem);font-weight:500;color:#8a6a2a;margin-top:.5rem;letter-spacing:.04em}
+.pc-deadline{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem}
+.pc-deadline .pc-tag{margin-top:0}
+.pc-count{font-size:14px}.pc-count b{color:#8a6a2a;font-weight:700}
+#pc-left{margin-left:.6rem;background:var(--peach);color:#fff;font-size:12px;padding:.2rem .8rem;border-radius:999px}
+#pc-left:empty{display:none}
+.pc-h{font-size:17px;font-weight:500;margin:2.8rem 0 .8rem;padding-left:.8rem;border-left:3px solid var(--gold)}
+.pc-p,.pc-note{font-size:14px;max-width:760px}.pc-note{color:var(--stone);font-size:13px;margin-top:.8rem}
+.pc-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media(max-width:760px){.pc-cats{grid-template-columns:1fr}}
+.pc-cat{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:1.3rem 1.4rem}
+.pc-cat span{font-family:var(--serif);font-size:2rem;color:var(--gold);line-height:1}
+.pc-cat h4{font-size:15px;font-weight:500;margin:.4rem 0 .3rem}.pc-cat p{font-size:13px;color:var(--stone)}
+.pc-how{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:760px){.pc-how{grid-template-columns:1fr}}
+.pc-step{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:1.3rem 1.4rem;font-size:13.5px}
+.pc-step b{display:block;font-weight:500;color:var(--peach-d);margin-bottom:.4rem}.pc-step ol{padding-left:1.3rem}
+.hash{background:var(--blush);color:var(--peach-d);padding:.05rem .45rem;border-radius:6px;white-space:nowrap}
+.pc-prize{background:#fff}
+.pc-form{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:1.6rem}
+.pc-check{font-size:13.5px;margin:.4rem 0}.pc-check input{width:auto;margin-right:.4rem}
+.pc-rules{margin-top:1.4rem;font-size:13px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:1rem 1.4rem}
+.pc-rules summary{cursor:pointer;font-weight:500}.pc-rules ul{margin-top:.6rem;padding-left:1.2rem;color:var(--stone)}
+.pc-cta{margin-top:2.5rem;text-align:center}.pc-cta p{font-size:14px;margin-bottom:1rem}.pc-cta .btn{margin:.3rem}
 footer{background:var(--ink);color:#c3cbd0;padding:3rem 0;font-size:12.5px}
 footer .logo{color:#fff}
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;align-items:end}
@@ -283,7 +307,8 @@ footer .logo{color:#fff}
       <a href="#recruit" class="btn" onclick="openTab('student')">見学・体験を申し込む</a>
       <a href="#kanazawa" class="btn ghost">金沢校のご案内</a>
     </div>
-    <a href="#setsumeikai" class="news"><b>NEWS</b>豊橋本校・金沢校 スクール説明会・見学会のご案内（予約制・参加無料）</a><br>
+    <a href="#photocontest" class="news"><b>NEWS</b>金沢コレクション フォトコンテスト 作品募集中（どなたでも参加OK・1/31締切）</a><br>
+    <a href="#setsumeikai" class="news" style="margin-top:.6rem"><b>NEWS</b>豊橋本校・金沢校 スクール説明会・見学会のご案内（予約制・参加無料）</a><br>
     <a href="#campaign" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 1期生募集（先着8名様・2027年1月末まで）</a><br>
     <a href="#spring" class="news" style="margin-top:.6rem"><b>NEWS</b>豊橋本校 春の入学キャンペーン（先着8名様・12/15〜3/20）</a><br>
     <a href="#special" class="news" style="margin-top:.6rem"><b>NEWS</b>金沢校 特別レッスンDay 12/22・12/23（2時間7,000円・税込／各回定員2名）</a>
@@ -293,10 +318,43 @@ footer .logo{color:#fff}
 <!-- PHOTO CONTEST -->
 <section id="photocontest" class="pc">
   <div class="wrap">
-    <span class="eyebrow">Photo Contest — Kanazawa Collection</span>
-    <h2 class="sec">金沢コレクション フォトコンテスト</h2>
-    <p class="sec-lead">金沢校の開校を記念して，卒業生が「金沢」をテーマにデザインした作品を紹介します．金箔や加賀五彩など，金沢らしさを指先で表現しました．</p>
-    <span class="pc-tag">金沢校オープン記念</span>
+    <span class="eyebrow">Photo Contest — Kanazawa Collection 2027</span>
+    <h2 class="sec">金沢コレクション フォトコンテスト<br><small class="pc-sub">作品募集中！どなたでも参加できます</small></h2>
+    <p class="sec-lead">金沢校の開校を記念して，「金沢を爪に」をテーマにしたネイル作品を募集します．卒業生はもちろん，サロンワーク中のネイリストさん，セルフネイル派の方，ネイル未経験の方も大歓迎．参加費は無料です．</p>
+    <div class="pc-deadline"><span class="pc-tag">金沢校オープン記念</span><span class="pc-count">応募締切 <b>2027年1月31日（日）</b><span id="pc-left"></span></span></div>
+
+    <h3 class="pc-h">テーマ</h3>
+    <p class="pc-p"><b>「金沢を爪に」</b> — 金箔，加賀五彩，九谷焼，兼六園の雪吊り，加賀友禅，水引など，あなたが感じる「金沢らしさ」を自由に表現してください．</p>
+
+    <h3 class="pc-h">募集部門</h3>
+    <div class="pc-cats">
+      <div class="pc-cat"><span>01</span><h4>プロ・卒業生部門</h4><p>ネイリストとして活動中の方，オレンジスティック卒業生の方．サロンワークで提案できるデザインを．</p></div>
+      <div class="pc-cat"><span>02</span><h4>一般・セルフネイル部門</h4><p>セルフネイル派の方，学生の方，ネイル未経験の方．自分の爪でも，家族や友人の爪でもOK．</p></div>
+      <div class="pc-cat"><span>03</span><h4>チップアート部門</h4><p>ネイルチップで制作した作品．モデルがいなくても参加できます．</p></div>
+    </div>
+
+    <h3 class="pc-h">応募方法（どちらか1つでOK）</h3>
+    <div class="pc-how">
+      <div class="pc-step"><b>A｜Instagramで応募</b>
+        <ol><li>Instagram <a href="https://www.instagram.com/yokomolinari/" target="_blank" rel="noopener">@yokomolinari</a> をフォロー</li><li>作品写真に <span class="hash">#金沢コレクション2027</span> と部門名（例：<span class="hash">#チップアート部門</span>）を付けて投稿</li><li>アカウントは公開設定にしてください</li></ol></div>
+      <div class="pc-step"><b>B｜応募フォームで応募</b>
+        <ol><li>下の応募フォームに入力して「応募内容を作成する」を押す</li><li>作成された内容に<strong>作品写真を添付</strong>して，メール（orangestick360@gmail.com）またはLINE公式（@977cdpja）でお送りください</li></ol></div>
+    </div>
+    <p class="pc-note">応募は1人3作品まで．写真は明るい場所で，爪全体がはっきり写るように撮影してください．</p>
+
+    <h3 class="pc-h">賞・特典</h3>
+    <table class="req pc-prize">
+      <tr><th>グランプリ（1名）</th><td>ディプロマ講座 1講座無料 ＋ 金沢校に作品を展示</td></tr>
+      <tr><th>部門賞（各部門1名）</th><td>オリジナルネイルバッグ</td></tr>
+      <tr><th>いいね賞（1名）</th><td>Instagramでいちばん「いいね」を集めた作品に，ジェルワンカラー体験レッスン無料券</td></tr>
+      <tr><th>参加賞（全員）</th><td>ジェルワンカラー体験レッスン（通常2,000円）無料</td></tr>
+    </table>
+    <p class="pc-note">入賞作品はスクールHP・Instagram，豊橋本校の店頭でも紹介します．</p>
+
+    <h3 class="pc-h">審査・発表</h3>
+    <p class="pc-p">講師による審査（7割）とInstagramの「いいね」数（3割）で決定します．結果は2027年2月中旬，このページのNEWSとInstagramで発表し，入賞者にはご連絡します．</p>
+
+    <h3 class="pc-h">参考作品（卒業生の作品）</h3>
     <div class="pc-grid">
       <figure class="pc-item">
         <img src="images/kanazawa-photocon-01.jpg" alt="黒・白・金のネイルチップ5本。パールと金のパーツ、金箔、赤・紫・白の花の手描きアート、金のうねりのあるデザイン" loading="lazy" width="1200" height="900">
@@ -310,7 +368,50 @@ footer .logo{color:#fff}
         <img src="images/kanazawa-photocon-03.jpg" alt="深紅のロングネイル。金のリボン、白い花、金の渦巻き、水引と金箔のアート" loading="lazy" width="1000" height="1500" style="object-position:center 18%">
         <figcaption><b>No.03</b>深紅に金のリボンと水引，金箔をあしらった華やかなロングネイル</figcaption>
       </figure>
-      <div class="pc-soon">作品は順次掲載します</div>
+    </div>
+
+    <h3 class="pc-h" id="pc-entry">応募フォーム</h3>
+    <form id="f-contest" class="pc-form" onsubmit="return build(event,'contest')">
+      <div class="frow">
+        <div><label>お名前<span class="rq">必須</span></label><input name="お名前" required></div>
+        <div><label>作品名・ペンネーム（掲載用）</label><input name="ペンネーム" placeholder="未記入の場合はイニシャルで掲載"></div>
+      </div>
+      <div class="frow">
+        <div><label>電話番号<span class="rq">必須</span></label><input name="電話番号" type="tel" required></div>
+        <div><label>メールアドレス</label><input name="メール" type="email"></div>
+      </div>
+      <div class="frow">
+        <div><label>応募部門<span class="rq">必須</span></label><select name="応募部門" required><option value="">選択してください</option><option>プロ・卒業生部門</option><option>一般・セルフネイル部門</option><option>チップアート部門</option></select></div>
+        <div><label>お住まいの地域</label><select name="地域"><option value="">選択してください</option><option>石川県</option><option>富山県</option><option>福井県</option><option>愛知県</option><option>その他</option></select></div>
+      </div>
+      <div class="frow">
+        <div><label>ネイル歴</label><select name="ネイル歴"><option value="">選択してください</option><option>未経験・セルフネイルのみ</option><option>スクール在学中・卒業生</option><option>ネイリスト（1〜5年）</option><option>ネイリスト（5年以上）</option></select></div>
+        <div><label>Instagramアカウント（お持ちの方）</label><input name="Instagram" placeholder="@から"></div>
+      </div>
+      <div><label>作品のテーマ・こだわり（100字程度）</label><textarea name="作品コメント" placeholder="例）兼六園の雪吊りを金のラインで表現しました"></textarea></div>
+      <div class="pc-check"><label><input type="checkbox" name="説明会・体験の案内" value="希望する"> スクールの説明会・体験レッスンの案内を希望する</label></div>
+      <div class="pc-check"><label><input type="checkbox" required> 下記の応募規約に同意します<span class="rq">必須</span></label></div>
+      <div><button class="btn" type="submit">応募内容を作成する</button></div>
+      <div class="out" id="o-contest"></div>
+    </form>
+
+    <details class="pc-rules">
+      <summary>応募規約</summary>
+      <ul>
+        <li>応募作品はご自身が制作したオリジナル作品に限ります．他の作品の模倣や，キャラクター・ブランドロゴなどを使った作品は対象外です．</li>
+        <li>ご自身以外の方の爪をモデルにする場合は，その方の同意を得てください．</li>
+        <li>応募作品の写真は，スクールのHP・SNS・告知物などで使用させていただく場合があります（ペンネームまたはイニシャルで掲載）．</li>
+        <li>未成年の方は保護者の同意を得たうえでご応募ください．</li>
+        <li>応募にかかる費用（材料費・通信費など）は応募者のご負担となります．</li>
+        <li>いただいた個人情報は，本コンテストの連絡とスクールのご案内（希望された方のみ）にのみ使用します．</li>
+        <li>賞・特典は譲渡・換金できません．体験レッスン・講座は豊橋本校または金沢校で受講いただけます．</li>
+      </ul>
+    </details>
+
+    <div class="pc-cta">
+      <p>参加された方は，スクールの説明会・見学会（無料）や体験レッスンもお気軽にどうぞ．</p>
+      <a class="btn" href="#pc-entry">応募フォームへ</a>
+      <a class="btn ghost" href="#setsumeikai">説明会・見学会のご案内</a>
     </div>
   </div>
 </section>
@@ -762,11 +863,11 @@ function build(e,k){
   e.preventDefault();
   const f=e.target, lines=[];
   new FormData(f).forEach((v,n)=>{ if(String(v).trim()) lines.push(`【${n}】${v}`); });
-  const subj=k==='teacher'?'【金沢校 講師応募】':'【見学・体験 申込】';
+  const subj=k==='teacher'?'【金沢校 講師応募】':k==='contest'?'【金沢コレクション フォトコンテスト 応募】':'【見学・体験 申込】';
   const body=lines.join('\n');
   const out=document.getElementById('o-'+k);
   const href=`mailto:${MAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
-  out.innerHTML=`下記の内容を <b>${MAIL}</b> 宛にメールでお送りください（LINE公式 @977cdpja でも受け付けています）。<pre></pre>
+  out.innerHTML=(k==='contest'?'<b>作品写真（最大3枚）を添付して</b>，':'')+`下記の内容を <b>${MAIL}</b> 宛にメールでお送りください（LINE公式 @977cdpja でも受け付けています）。<pre></pre>
     <div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn" href="${href}">メールアプリで開く</a><button type="button" class="btn ghost" id="cp-${k}">内容をコピー</button></div>`;
   out.querySelector('pre').textContent=subj+'\n'+body;
   out.classList.add('on');
@@ -777,6 +878,7 @@ function build(e,k){
   };
   return false;
 }
+(function(){var el=document.getElementById('pc-left');if(!el)return;var d=Math.ceil((new Date('2027-02-01T00:00:00+09:00')-new Date())/864e5);el.textContent=d>0?'あと'+d+'日':'';if(d<=0){var c=document.querySelector('.pc-count');if(c)c.innerHTML='募集は終了しました．たくさんのご応募ありがとうございました．';}})();
 </script>
 <script>
 /* コンバージョン計測：Google広告で作成した各アクションの「ラベル」を '' の中に入れてください */
