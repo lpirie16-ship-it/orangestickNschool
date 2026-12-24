@@ -203,6 +203,12 @@ textarea{min-height:110px;resize:vertical}
 .pc-item img{width:100%;height:auto;aspect-ratio:1.618/1;object-fit:cover;display:block}
 .pc-item figcaption{margin:0;padding:.9rem 1.1rem;font-size:13px;color:var(--ink)}
 .pc-item figcaption b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#8a6a2a;font-weight:400;margin-right:.6rem}
+.pc-works{grid-template-columns:repeat(2,1fr);margin-top:1.4rem}
+@media(max-width:560px){.pc-works{grid-template-columns:1fr}}
+.pc-works .pc-item{border-radius:4px;padding:12px 12px 0}
+.pc-works .pc-item img{aspect-ratio:4/3}
+.pc-works figcaption{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem 1rem;padding:.9rem .2rem 1rem}
+.pc-works figcaption b{font-size:12px;margin-right:0}
 .pc-soon{border:1px dashed #cdb88a;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;min-height:200px;padding:1.5rem;font-size:13px;color:var(--stone)}
 .pc-sub{display:block;font-family:var(--sans);font-size:clamp(1rem,2.2vw,1.25rem);font-weight:500;color:#8a6a2a;margin-top:.5rem;letter-spacing:.04em}
 .pc-deadline{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem}
@@ -341,18 +347,27 @@ footer .logo{color:#fff}
     <h3 class="pc-h">審査・発表</h3>
     <p class="pc-p">講師が審査します．Instagramでの反応も参考にします．結果は2027年2月中旬，このページのNEWSとInstagramで発表し，入賞者にはご連絡します．</p>
 
-    <h3 class="pc-h">参考作品</h3>
-    <div class="pc-grid">
+    <h3 class="pc-h" id="pc-works">出品作品</h3>
+    <p class="pc-p">「金沢の文化とネイルアート」をテーマに寄せられた作品をご紹介します．</p>
+    <div class="pc-grid pc-works">
       <figure class="pc-item">
         <img src="images/kanazawa-photocon-01.jpg" alt="黒・白・金のネイルチップ5本。パールと金のパーツ、金箔、赤・紫・白の花の手描きアート、金のうねりのあるデザイン" loading="lazy" width="1200" height="900">
+        <figcaption><b>Entry No.01</b></figcaption>
       </figure>
       <figure class="pc-item">
         <img src="images/kanazawa-photocon-02.jpg" alt="クリアに金ラメのグラデーションのネイルチップ5本。赤い花と緑の葉、ピンクの水引、扇子の和柄アート" loading="lazy" width="1200" height="900">
+        <figcaption><b>Entry No.02</b></figcaption>
       </figure>
       <figure class="pc-item">
         <img src="images/kanazawa-photocon-03.jpg" alt="深紅のロングネイル。金のリボン、白い花、金の渦巻き、水引と金箔のアート" loading="lazy" width="1000" height="1500" style="object-position:center 18%">
+        <figcaption><b>Entry No.03</b></figcaption>
+      </figure>
+      <figure class="pc-item">
+        <img src="images/kanazawa-photocon-04.jpg" alt="黒・金・深紅のネイルチップ4本。黒地に金の草花文様、金箔のライン、深紅に金の麻の葉文様、黒地に散らした金箔" loading="lazy" width="1200" height="900">
+        <figcaption><b>Entry No.04</b></figcaption>
       </figure>
     </div>
+    <p class="pc-note">掲載は順不同です．作品は順次追加します．</p>
 
     <h3 class="pc-h" id="pc-entry">応募フォーム</h3>
     <form id="f-contest" class="pc-form" onsubmit="return build(event,'contest')">
